@@ -1,16 +1,33 @@
-## Hi there 👋
+## Hey there! 👋
 
-<!--
-**Anupam-yadav135/Anupam-yadav135** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Anupam Yadav**, a Software Engineering student at **Pune Institute of Computer Technology (PICT), Pune**.
 
-Here are some ideas to get you started:
+### 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 I enjoy building full-stack web applications.
+- ⚙️ Interested in backend development and system design.
+- 🤖 Exploring AI and machine learning through projects.
+- 🏆 I like participating in hackathons and coding contests.
+- 📚 Currently improving my DSA and problem-solving skills.
+- 📈 Interested in finance and technology.
+
+### ⚡ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,java,react,nodejs,express,mongodb,docker,git&perline=8" />
+</p>
+
+### 🌱 Currently Exploring
+
+- 🚀 Backend Development
+- ⚡ System Design
+- 📚 Data Structures & Algorithms
+
+### ☕ Outside of Coding
+
+- 🎵 Listening to music
+- 🏸 Playing badminton
+- 💡 Building side projects
+- 🌍 Learning new technologies
+
+> *Always learning, always building.*
