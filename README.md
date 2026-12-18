@@ -1,25 +1,71 @@
-# Anupam Yadav
+<img src="./night.svg" width="100%" alt="Anupam Yadav · Backend developer · Pune, India · PICT 2028">
 
-I study Information Technology at Pune Institute of Computer Technology (PICT). I build backend systems for the finance club and live coding contests.
+<p align="center">
+  <a href="https://www.linkedin.com/in/anupam-p-yadav/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:anupamprashantyadav123@gmail.com"><strong>Email ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Anupam-yadav135?tab=repositories"><strong>Repositories ↗</strong></a>
+</p>
 
-**B.E. · Class of 2028** &nbsp; / &nbsp; Tech Head at PFISOC &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/anupam-p-yadav/) · [Email](mailto:anupamprashantyadav123@gmail.com)
+I’m Anupam, an Information Technology student at **Pune Institute of Computer Technology** and Tech Head at **PFISOC**, our finance club. I build the software behind campus events, from the leaderboard people watch during a contest to the attendance records we need afterwards.
 
-## What happens after a club event?
+### Selected work
 
-At PFISOC, processing attendance for over 100 students used to take two to three hours. I built the APIs for a portal that brings event scheduling, attendance and participation records together. The same job now takes about ten minutes.
+<details>
+<summary><code>01</code> &nbsp; <strong>IEEE Reverse Coding</strong> &nbsp; · &nbsp; 300 concurrent players</summary>
 
-![PFISOC attendance processing for over 100 students fell from 2–3 hours to 10 minutes.](./attendance.svg)
+I built and deployed the quiz platform for a 30-minute live contest. Players could use Hint, Flip and Freeze while the leaderboard updated in real time. The platform stayed online throughout the contest.
 
-I used **Node.js, Express and MongoDB** for the event and attendance records, and **Cloudinary** for image uploads.
+I deployed it on AWS with Docker, served it through Nginx and used Certbot for HTTPS.
 
-## Other projects
+</details>
 
-**IEEE Reverse Coding** &nbsp; · &nbsp; February 2026  
-I built and deployed the quiz platform for a 30-minute contest with 300 concurrent participants. Players could use Hint, Flip and Freeze while the leaderboard updated live. I ran the application on AWS with Docker and Nginx.
+<details>
+<summary><code>02</code> &nbsp; <strong>PFISOC activity portal</strong> &nbsp; · &nbsp; 2–3 hours down to 10 minutes</summary>
 
-**Life cycle assessment for mining and metallurgy** &nbsp; · &nbsp; August 2025  
-I wrote Python services with FastAPI and Flask to process assessment data and store project history in MongoDB. I connected those services to an AI reporting tool that generated PowerPoint presentations from the results.
+Processing attendance for 100+ students used to take most of an afternoon. I built the APIs that bring event scheduling, attendance and student participation into one portal.
+
+![Attendance processing time before and after the portal](./attendance.svg)
+
+I used Node.js, Express and MongoDB for the portal and Cloudinary for event images.
+
+</details>
+
+<details>
+<summary><code>03</code> &nbsp; <strong>Life cycle assessment</strong> &nbsp; · &nbsp; Mining and metallurgy</summary>
+
+I built Python services to process assessment data and keep a history of each project in MongoDB. I connected the FastAPI and Flask services to an AI reporting tool that turned the results into PowerPoint presentations.
+
+</details>
+
+### A round of reverse coding
+
+I’ve solved 400+ problems across CodeChef, Codeforces and LeetCode. Here’s one for you. **What does this return for 13?**
+
+```cpp
+int mystery(unsigned n) {
+    int steps = 0;
+    while (n) {
+        n &= n - 1;
+        ++steps;
+    }
+    return steps;
+}
+```
+
+<details>
+<summary>Hint</summary>
+
+Write 13 in binary. Compare its bits with those of 12.
+
+</details>
+
+<details>
+<summary>Reveal the answer</summary>
+
+**3.** Each iteration clears the lowest set bit. In binary, the path is <code>1101 → 1100 → 1000 → 0000</code>. The function counts the ones in the original number.
+
+</details>
 
 ---
 
-Outside project work, I’ve mentored first-year students at an IEEE hackathon and solved 400+ problems across CodeChef, Codeforces and LeetCode. I’m also interested in how software powers capital markets.
+<p align="center"><sub>Interested in capital markets and the systems behind them. Always up for a game of badminton.</sub></p>
