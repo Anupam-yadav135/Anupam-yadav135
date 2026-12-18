@@ -76,8 +76,8 @@ I built Python services that process environmental assessment data, keep a histo
 ### Tech stack
 
 <p align="center">
-  <img width="388" src="./stack-build.svg" alt="Languages &amp; web — C++ · Python · JavaScript · SQL · HTML · CSS · React · Canvas API">
-  <img width="388" src="./stack-api.svg" alt="Backend &amp; data — Node.js · Express · FastAPI · Flask · REST APIs · MongoDB · Mongoose · MySQL">
-  <img width="388" src="./stack-ops.svg" alt="Security &amp; deployment — JWT · bcrypt · HttpOnly cookies · RBAC · Docker · AWS · Nginx · Certbot">
-  <img width="388" src="./stack-tools.svg" alt="Tools &amp; AI — Git · GitHub · Postman · Multer · Cloudinary · LLMs · RAG · ReportLab">
+  <img width="388" src="./stack-build.svg" alt="Languages &amp; web — C++, Python, JavaScript, SQL, HTML, CSS, React, Canvas API">
+  <img width="388" src="./stack-api.svg" alt="Backend &amp; data — Node.js, Express, FastAPI, Flask, REST APIs, MongoDB, Mongoose, MySQL">
+  <img width="388" src="./stack-ops.svg" alt="Security &amp; deployment — JWT, bcrypt, HttpOnly cookies, RBAC, Docker, AWS, Nginx, Certbot">
+  <img width="388" src="./stack-tools.svg" alt="Tools &amp; AI — Git, GitHub, Postman, Multer, Cloudinary, LLMs, RAG, ReportLab">
 </p>
