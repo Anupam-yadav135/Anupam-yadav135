@@ -75,20 +75,9 @@ I built Python services that process environmental assessment data, keep a histo
 
 ### Tech stack
 
-| Area | Technologies I’ve worked with |
-| --- | --- |
-| Languages | C++, Python, JavaScript, SQL |
-| Backend | Node.js, Express, FastAPI, Flask, REST APIs |
-| Data | MongoDB, Mongoose, MySQL |
-| Web | HTML, CSS, React, Canvas API |
-| Authentication | JWT, HTTP-only cookies, bcrypt, role-based access control |
-| Deployment | Docker, AWS, Nginx, Certbot |
-| Tools and media | Git, GitHub, Postman, Multer, Cloudinary |
-| AI and reporting | LLM integration, retrieval-augmented generation (RAG), ReportLab |
-
-<details>
-<summary><strong>Where have I used RAG?</strong> &nbsp; · &nbsp; Smart India Hackathon</summary>
-
-For Smart India Hackathon 2024, I worked on a Python backend that retrieved relevant information for a language model and used ReportLab to generate PDF reports. Our team was one of 45 selected at the institute level.
-
-</details>
+<p align="center">
+  <img width="388" src="./stack-build.svg" alt="Languages &amp; web — C++ · Python · JavaScript · SQL · HTML · CSS · React · Canvas API">
+  <img width="388" src="./stack-api.svg" alt="Backend &amp; data — Node.js · Express · FastAPI · Flask · REST APIs · MongoDB · Mongoose · MySQL">
+  <img width="388" src="./stack-ops.svg" alt="Security &amp; deployment — JWT · bcrypt · HttpOnly cookies · RBAC · Docker · AWS · Nginx · Certbot">
+  <img width="388" src="./stack-tools.svg" alt="Tools &amp; AI — Git · GitHub · Postman · Multer · Cloudinary · LLMs · RAG · ReportLab">
+</p>
