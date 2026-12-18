@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 154" width="760" height="154" role="img" aria-labelledby="title desc">
+  <title id="title">PFISOC attendance processing time</title>
+  <desc id="desc">For over 100 students, processing took 120 to 180 minutes before the portal and 10 minutes with it. The striped segment shows the range.</desc>
+  <rect width="760" height="154" rx="12" fill="#101b29"/>
+  <g font-family="Arial, sans-serif" fill="#f4f7fc" font-size="18">
+    <text x="24" y="32" font-size="15" letter-spacing="2" fill="#b5c9df" font-weight="bold">ATTENDANCE PROCESSING</text>
+    <text x="610" y="32" font-size="16"  fill="#b5c9df">100+ students</text>
+    <path d="M24 48H736" stroke="#31435a"/>
+    <text x="24" y="83">Before</text>
+    <text x="24" y="128">With portal</text>
+    <rect x="148" y="68" width="420" height="15" rx="3" fill="#3d5069"/>
+    <path stroke="#99adc7" stroke-width="3" d="M428 83l10 -15 M436 83l10 -15 M444 83l10 -15 M452 83l10 -15 M460 83l10 -15 M468 83l10 -15 M476 83l10 -15 M484 83l10 -15 M492 83l10 -15 M500 83l10 -15 M508 83l10 -15 M516 83l10 -15 M524 83l10 -15 M532 83l10 -15 M540 83l10 -15 M548 83l10 -15"/>
+    <rect x="148" y="68" width="280" height="15" fill="#a7b8cd"/>
+    <rect x="148" y="113" width="23.333" height="15" rx="3" fill="#61e4c7"/>
+    <g  font-weight="bold">
+      <text x="610" y="83">2–3 hours</text>
+      <text x="610" y="128" fill="#61e4c7">10 minutes</text>
+    </g>
+  </g>
+</svg>
